@@ -2,14 +2,14 @@
   "inventory": [
     {
       "MaterialTitle": {
-        "Name": "2.0 - 5.1 AUDIO DSP - ADUA1701 & PCM5102A",
+        "Name": "2.0 - 5.1 AUDIO DSP - ADUA1701 \u0026 PCM5102A",
         "PN": "SHK01",
         "MF": "Sree Hari Krishna - Erode"
       },
       "MID": "MID20393",
-      "MD": "2.1 - 5.1 AUDIO DSP - ADUA1701 & PCM5102A by Sree Hari Krishna - Erode (SHK01)\r\nInput Supply: 5V\r\nIN - L, R, GND (Stereo IN)\r\nOUT - FL, FR, SL, SR, C, SW (Front left/right, Surround Left/Right, Center, Subwoofer)\r\n\r\nSupports 28-/56-bit Audio.\r\n\r\n",
+      "MD": "2.1 - 5.1 AUDIO DSP - ADUA1701 \u0026 PCM5102A by Sree Hari Krishna - Erode (SHK01)\r\nInput Supply: 5V\r\nIN - L, R, GND (Stereo IN)\r\nOUT - FL, FR, SL, SR, C, SW (Front left/right, Surround Left/Right, Center, Subwoofer)\r\n\r\nSupports 28-/56-bit Audio.\r\n\r\n",
       "MT": "Design/Module",
-      "MQNT": 0,
+      "MQNT": 1,
       "MCost": 1200.0,
       "MQATG": "#CLASS_0",
       "ML": "",
