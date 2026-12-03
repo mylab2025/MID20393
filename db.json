@@ -9,7 +9,7 @@
       "MID": "MID20393",
       "MD": "2.1 - 5.1 AUDIO DSP - ADUA1701 & PCM5102A by Sree Hari Krishna - Erode (SHK01)\r\nInput Supply: 5V\r\nIN - L, R, GND (Stereo IN)\r\nOUT - FL, FR, SL, SR, C, SW (Front left/right, Surround Left/Right, Center, Subwoofer)\r\n\r\nSupports 28-/56-bit Audio.\r\n\r\n",
       "MT": "Design/Module",
-      "MQNT": 1,
+      "MQNT": 0,
       "MCost": 1200.0,
       "MQATG": "#CLASS_0",
       "ML": "",
